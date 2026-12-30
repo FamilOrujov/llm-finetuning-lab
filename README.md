@@ -18,7 +18,7 @@
 
 ## What Is This Repository
 
-This repository is a **living laboratory** for LLM fine-tuning experiments. Each folder contains a complete, self-contained project that fine-tunes a large language model for a specific task, from sentiment analysis to code generation, from summarization to domain-specific assistants.
+This repository is a **living laboratory** for LLM fine-tuning experiments. Each folder contains a complete, self-contained project that fine-tunes a large language model for a specific task, from sentiment analysis to code generation, from summarization to domain-specific assistants
 
 I will add my open-source fine-tuning experiments here over time. Every project includes full training code, datasets, and detailed documentation so you can reproduce the results on free-tier GPUs like Google Colab T4.
 
